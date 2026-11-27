@@ -2,7 +2,7 @@
 
 from abc import ABC, abstractmethod
 from datetime import datetime
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 from pydantic import BaseModel, ConfigDict, Field
 
 from trading_intelligence.market_data.schemas import Candle
@@ -18,7 +18,7 @@ class IndicatorOutput(BaseModel):
     symbol: str
     timeframe: str
     timestamp: datetime
-    values: Dict[str, float] = Field(..., description="Mapa chave/valor dos cálculos (ex: {'value': 45.2, 'upper': 50.0})")
+    values: Dict[str, Optional[float]] = Field(..., description="Mapa chave/valor dos cálculos (ex: {'value': 45.2, 'upper': 50.0})")
     metadata: Dict[str, Any] = Field(default_factory=dict, description="Informações contextuais extras")
 
 

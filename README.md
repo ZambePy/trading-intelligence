@@ -64,7 +64,7 @@ flowchart TD
 
 1. Clone o repositório:
    ```bash
-   git clone <URL_DO_REPOSITORIO>
+   git clone <https://github.com/ZambePy/trading-intelligence.git>
    cd trading-intelligence
    ```
 
